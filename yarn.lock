@@ -34,7 +34,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/css-calc@npm:^3.4.3":
+"@csstools/css-calc@npm:^3.4.4":
   version: 3.4.4
   resolution: "@csstools/css-calc@npm:3.4.4"
   peerDependencies:
@@ -53,7 +53,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/css-syntax-patches-for-csstree@npm:^1.1.16":
+"@csstools/css-syntax-patches-for-csstree@npm:^1.1.17":
   version: 1.1.17
   resolution: "@csstools/css-syntax-patches-for-csstree@npm:1.1.17"
   peerDependencies:
@@ -72,7 +72,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/media-query-list-parser@npm:^5.0.2":
+"@csstools/media-query-list-parser@npm:^5.0.3":
   version: 5.0.3
   resolution: "@csstools/media-query-list-parser@npm:5.0.3"
   peerDependencies:
@@ -112,20 +112,20 @@ __metadata:
   linkType: hard
 
 "@eslint-community/regexpp@npm:^4.12.2":
-  version: 4.12.3
-  resolution: "@eslint-community/regexpp@npm:4.12.3"
-  checksum: 10c0/9b123d7298be2935097a1dc620373b4e9b3861123ba542de86bc4e941428bfb10a0a8dd1ae236b853c5b704f263faf318f8b5e23563b9f70405c7a388fcdf42f
+  version: 4.12.4
+  resolution: "@eslint-community/regexpp@npm:4.12.4"
+  checksum: 10c0/bcb40b5f30777fccd452f2b2e47135de4cc955f23e656415c827ef0d48c8441affbb7ade58f34a5a222707b1f948cb16c635b59ca6f5b697ea66bc90c5992581
   languageName: node
   linkType: hard
 
-"@eslint/config-array@npm:^0.23.6":
-  version: 0.23.6
-  resolution: "@eslint/config-array@npm:0.23.6"
+"@eslint/config-array@npm:^0.23.7":
+  version: 0.23.7
+  resolution: "@eslint/config-array@npm:0.23.7"
   dependencies:
     "@eslint/object-schema": "npm:^3.0.5"
     debug: "npm:^4.3.1"
     minimatch: "npm:^11.0.5"
-  checksum: 10c0/adf798a55b4f58e1db954347633ca2c07c51d413590f274f77d1d94d3413de3d321e3558e313f616a822cb76d90e9c378ec6dd2f49b3e51a2070e61f4405f2ae
+  checksum: 10c0/56e601428716fd32f74b5e32c41eaa5264cab013fadbf679bbae55b954bb1b58f7c2f0c552eeccfca4bcb4de6e458e65fa1325ef8c7e59f857b095893c56da80
   languageName: node
   linkType: hard
 
@@ -188,141 +188,141 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@herb-tools/analysis@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/analysis@npm:0.11.2"
+"@herb-tools/analysis@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/analysis@npm:0.11.3"
   dependencies:
-    "@herb-tools/core": "npm:0.11.2"
+    "@herb-tools/core": "npm:0.11.3"
     picomatch: "npm:^4.0.7"
     tinyglobby: "npm:^0.2.15"
   peerDependencies:
-    "@herb-tools/core": 0.11.2
-  checksum: 10c0/a358ad5a22d8377fabb57bfbb3dc482b76c369f152158cf3cca9ae662d4e6c4f09ba084adbd76b6edc74200ac113c0207dc638591845e79a1f49ae4a26503add
+    "@herb-tools/core": 0.11.3
+  checksum: 10c0/d7214cceb820a05c7cedc4d4f4f42e6d97e59eb5f302212d365e3f5ed5d18fd6410a94d9a685c30aec57c97c53d182e483266fdb518a6559d1a4acd9c306ba0e
   languageName: node
   linkType: hard
 
-"@herb-tools/client@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/client@npm:0.11.2"
-  checksum: 10c0/a434bd703e46c953184ef9e21bc49c35762759d04aafc8c58e3a45ab4ed7b5be22c09aa6d11fb96de2d82911d4f0e6f02390c25cef330d43f4f7784abe6db3f7
+"@herb-tools/client@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/client@npm:0.11.3"
+  checksum: 10c0/832e3dba7ffca52629ed255b7754284a880ebf4a249a548344802ba978049c01e3f8e4b64c71f4386b2b4d18df1292b72b57731a58062b6b52ef07ba580091a3
   languageName: node
   linkType: hard
 
-"@herb-tools/config@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/config@npm:0.11.2"
+"@herb-tools/config@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/config@npm:0.11.3"
   dependencies:
-    "@herb-tools/core": "npm:0.11.2"
+    "@herb-tools/core": "npm:0.11.3"
     picomatch: "npm:^4.0.7"
     tinyglobby: "npm:^0.2.16"
     yaml: "npm:^2.9.1"
-  checksum: 10c0/ed1f67a732d635a7acc7deb85b8969f224623fd9235c54965759b8ef72dace9c0792e3d90d1a22abbd3ea166d99b69f0f460ab9c90668f63fd8a6769fdebeff1
+  checksum: 10c0/f4a9ffc2c86d226179b0b3b553df3918276f3bbc748713496fe79e295ad6854779a789f5ebdcf2934eb4c512afbc643542f2758be6d57fb1d38664c2c833b168
   languageName: node
   linkType: hard
 
-"@herb-tools/core@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/core@npm:0.11.2"
+"@herb-tools/core@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/core@npm:0.11.3"
   dependencies:
     "@ruby/prism": "npm:2.1.0"
-  checksum: 10c0/27eb6f4983d91e318e13a31f1bcb77c0a3e8450b2fe88ca00d77800491d6e47b6336c23506ad65bec50eebd419c0b69cbc9414fd66aab1eaf51ecaa83f72513a
+  checksum: 10c0/5b77925f2f62903409810db5a14c9320fd278a41e8b0f26b13805b035ba3c7ec496da2f600aaa6191ab855d11a3462b56e5982c24238a63d378726ed320924c1
   languageName: node
   linkType: hard
 
-"@herb-tools/formatter@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/formatter@npm:0.11.2"
+"@herb-tools/formatter@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/formatter@npm:0.11.3"
   dependencies:
-    "@herb-tools/config": "npm:0.11.2"
-    "@herb-tools/core": "npm:0.11.2"
-    "@herb-tools/highlighter": "npm:0.11.2"
-    "@herb-tools/node-wasm": "npm:0.11.2"
-    "@herb-tools/printer": "npm:0.11.2"
-    "@herb-tools/rewriter": "npm:0.11.2"
+    "@herb-tools/config": "npm:0.11.3"
+    "@herb-tools/core": "npm:0.11.3"
+    "@herb-tools/highlighter": "npm:0.11.3"
+    "@herb-tools/node-wasm": "npm:0.11.3"
+    "@herb-tools/printer": "npm:0.11.3"
+    "@herb-tools/rewriter": "npm:0.11.3"
     "@ruby/prism": "npm:2.1.0"
     tinyglobby: "npm:^0.2.15"
   bin:
     herb-format: bin/herb-format
-  checksum: 10c0/83f4cb43f53ec76d1cbe68088a0559b1af67b3027aeeb9c810eca86175b4f53b997e458628eb02f2fd29aec1ca34f896636bcef871564631023bb40c0dafcb70
+  checksum: 10c0/e1d2556e34f89de0ae2e0b75c0163d7b384db27039b2fd1ea6ac176c780c0320b66b1ad085fccbb8e9650ad31ce5953a8aefe38dd7611992df7cc6dd7c78758c
   languageName: node
   linkType: hard
 
-"@herb-tools/highlighter@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/highlighter@npm:0.11.2"
+"@herb-tools/highlighter@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/highlighter@npm:0.11.3"
   dependencies:
-    "@herb-tools/core": "npm:0.11.2"
-    "@herb-tools/node-wasm": "npm:0.11.2"
+    "@herb-tools/core": "npm:0.11.3"
+    "@herb-tools/node-wasm": "npm:0.11.3"
     ansi_up: "npm:^6.0.6"
   bin:
     herb-highlight: bin/herb-highlight
-  checksum: 10c0/272355a2edb706ba700d1a27fecc20a614a8ea66abf64bd9a42ced6ada32d44a22cfb29ce8146b8e3048f0f67c9dfb44e2df5c1741e2216963ac19a3f6ae4509
+  checksum: 10c0/706de8c9e5e4ab3e3c98f802870b76cbfb982d1eca6b7ea5a4d399a51d15e593be5e6e2d831027d57c45184737f6bd6cbbc70bf7688432374cb4f0802d05b6fc
   languageName: node
   linkType: hard
 
-"@herb-tools/linter@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/linter@npm:0.11.2"
+"@herb-tools/linter@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/linter@npm:0.11.3"
   dependencies:
-    "@herb-tools/analysis": "npm:0.11.2"
-    "@herb-tools/client": "npm:0.11.2"
-    "@herb-tools/config": "npm:0.11.2"
-    "@herb-tools/core": "npm:0.11.2"
-    "@herb-tools/highlighter": "npm:0.11.2"
-    "@herb-tools/node-wasm": "npm:0.11.2"
-    "@herb-tools/printer": "npm:0.11.2"
-    "@herb-tools/rewriter": "npm:0.11.2"
+    "@herb-tools/analysis": "npm:0.11.3"
+    "@herb-tools/client": "npm:0.11.3"
+    "@herb-tools/config": "npm:0.11.3"
+    "@herb-tools/core": "npm:0.11.3"
+    "@herb-tools/highlighter": "npm:0.11.3"
+    "@herb-tools/node-wasm": "npm:0.11.3"
+    "@herb-tools/printer": "npm:0.11.3"
+    "@herb-tools/rewriter": "npm:0.11.3"
     "@ruby/prism": "npm:2.1.0"
     picomatch: "npm:^4.0.7"
     postcss: "npm:^8.5.29"
-    postcss-selector-parser: "npm:^7.1.7"
+    postcss-selector-parser: "npm:^7.2.1"
     tinyglobby: "npm:^0.2.15"
   bin:
     herb-lint: bin/herb-lint
-  checksum: 10c0/79ae1617888bf8d6fc59d34a7c36957ae5eb2ccfa8c567d0e547f1fcdbfdb86dfc2b0ce34d731dc7ac1ac936c7a8efc5b16193dc246e454c957b4259451e37be
+  checksum: 10c0/9341095d00af91a2d7a5deb5dbe949c189e1d49506496b7f1973612d032947b782587c7e48de6d978c54e49ef5537f186287083db92a8ab0815be5a4a92eb1d6
   languageName: node
   linkType: hard
 
-"@herb-tools/node-wasm@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/node-wasm@npm:0.11.2"
+"@herb-tools/node-wasm@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/node-wasm@npm:0.11.3"
   dependencies:
-    "@herb-tools/core": "npm:0.11.2"
+    "@herb-tools/core": "npm:0.11.3"
     "@ruby/prism": "npm:2.1.0"
-  checksum: 10c0/f9c6f833479a37db9c38f622114cc70b3ec9f13fdb5aac81ef12d5f5672aaf5f387a9b133a6043bfb9b544924e225c8f6328686b6108792fcfe5477134fb4ab9
+  checksum: 10c0/e32dfa050132238c0766b0c1845d96d377f17cfcf65739519ebff6dd64dc57900c6fe0606cd63dcae7aecd39de97de74e76e3f488fc78e23f9bfa23d5cd48d44
   languageName: node
   linkType: hard
 
-"@herb-tools/printer@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/printer@npm:0.11.2"
+"@herb-tools/printer@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/printer@npm:0.11.3"
   dependencies:
-    "@herb-tools/config": "npm:0.11.2"
-    "@herb-tools/core": "npm:0.11.2"
-    "@herb-tools/node-wasm": "npm:0.11.2"
+    "@herb-tools/config": "npm:0.11.3"
+    "@herb-tools/core": "npm:0.11.3"
+    "@herb-tools/node-wasm": "npm:0.11.3"
     tinyglobby: "npm:^0.2.15"
   bin:
     herb-print: bin/herb-print
-  checksum: 10c0/9edd26b93e3e567516e6b658fe80886d73daa2238898cad0a533be1781bb69b491b2f1fd46db63f22524d64cc3bf2979449bf4b6bbdbd19fe53bf2212e501360
+  checksum: 10c0/293ae7abd59ed3ca5bd37c5f8a3ba4749082146779d57e1ee0cb6d247302fd8e907795fe16346ce139b41ddcce56770b1e6aaeb490e0b6a7f23181df9d134b7d
   languageName: node
   linkType: hard
 
-"@herb-tools/rewriter@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/rewriter@npm:0.11.2"
+"@herb-tools/rewriter@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/rewriter@npm:0.11.3"
   dependencies:
-    "@herb-tools/core": "npm:0.11.2"
-    "@herb-tools/printer": "npm:0.11.2"
-    "@herb-tools/tailwind-class-sorter": "npm:0.11.2"
+    "@herb-tools/core": "npm:0.11.3"
+    "@herb-tools/printer": "npm:0.11.3"
+    "@herb-tools/tailwind-class-sorter": "npm:0.11.3"
     "@ruby/prism": "npm:2.1.0"
     tinyglobby: "npm:^0.2.15"
-  checksum: 10c0/433f28d73e624601b1f8c1b563ac3b2a38556f56118c076f641d44da0294f66508e6a60e63a753e7519fff6ed85b06a27c84cb0fc034c24a8b9b8f92d82401b0
+  checksum: 10c0/17162d312f3fd2e47b2229769817d8edd6159c3582e34849f021fa44dfa39b5a286ae580453e2af2825360badee077fe547143927976dc09a6c0b764ea6234f8
   languageName: node
   linkType: hard
 
-"@herb-tools/tailwind-class-sorter@npm:0.11.2":
-  version: 0.11.2
-  resolution: "@herb-tools/tailwind-class-sorter@npm:0.11.2"
+"@herb-tools/tailwind-class-sorter@npm:0.11.3":
+  version: 0.11.3
+  resolution: "@herb-tools/tailwind-class-sorter@npm:0.11.3"
   dependencies:
     clear-module: "npm:^4.1.3"
     escalade: "npm:^3.2.0"
@@ -334,7 +334,7 @@ __metadata:
   peerDependenciesMeta:
     tailwindcss:
       optional: true
-  checksum: 10c0/b799281ca17c384b62a6db471b48f3e80668571202f98c821103c53b5689a68c68607ba23fa96a4fd04e16005b65ac39638f62ff7d567f93f328534b0c7ebc51
+  checksum: 10c0/50c91574de703e0db3d2572fe74f5afa8dc99fd885a9db5ae4c5450685d24cf17b6da1c1f072df34fec855f6261907f7869be51a97f514955881b35c072df8ac
   languageName: node
   linkType: hard
 
@@ -628,11 +628,11 @@ __metadata:
   linkType: hard
 
 "brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.8":
-  version: 5.1.0
-  resolution: "brace-expansion@npm:5.1.0"
+  version: 5.1.2
+  resolution: "brace-expansion@npm:5.1.2"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10c0/e45471e38321aa12dd38c4e76ffd065efe1056b053ce6035922742351aa836666a71deca248d0bb875d3d135ca0f77588101370a629b56803e8b6495acc4f251
+  checksum: 10c0/1384303638781c6a5eb3c8a7201a05e9539505792a48ec89c946b88870b7eb758c4ce26e7b5c6ae258df8b3fad5832e2ff541630931b980c3a0d9bb742962be4
   languageName: node
   linkType: hard
 
@@ -751,13 +751,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -882,13 +882,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:10.15.0":
-  version: 10.15.0
-  resolution: "eslint@npm:10.15.0"
+"eslint@npm:10.16.0":
+  version: 10.16.0
+  resolution: "eslint@npm:10.16.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.8.0"
     "@eslint-community/regexpp": "npm:^4.12.2"
-    "@eslint/config-array": "npm:^0.23.6"
+    "@eslint/config-array": "npm:^0.23.7"
     "@eslint/config-helpers": "npm:^0.7.0"
     "@eslint/core": "npm:^1.2.1"
     "@eslint/plugin-kit": "npm:^0.7.3"
@@ -923,7 +923,7 @@ __metadata:
       optional: true
   bin:
     eslint: bin/eslint.js
-  checksum: 10c0/81775d3bc273007b3b6f08d114f57b0c83527e8ebbb89674726bbd29b66883a6fef016a0271e05014a067d1c1079514c5523df96b86740fdfe65ef56abacb030
+  checksum: 10c0/64e67dc2e943a596987f4f7ed721b0de5fdc3dcbfbeef64866c6415bf3d21d0a69a0b0d9e26b4092e295a5020f6f3ddd8e98d074e25e6528e53288e5dc48f771
   languageName: node
   linkType: hard
 
@@ -1041,9 +1041,9 @@ __metadata:
   linkType: hard
 
 "flatted@npm:^3.4.2":
-  version: 3.4.4
-  resolution: "flatted@npm:3.4.4"
-  checksum: 10c0/a3a52a88ea5a4c333e5a1f097dcd87a037fa31c236a77cf46222c2aa4036ef895ab9bc76138a66d9dc22bdb3652128f9598cd26e7439561bf19f67276e2bc37e
+  version: 3.6.1
+  resolution: "flatted@npm:3.6.1"
+  checksum: 10c0/435744e659eea2003a0b932ea6f31af2819d205acc5479ec4225413b877b3fcd959bd89af36f588a62fe0707209bb1bcbdb9f934b81d44a5754f328ede47af06
   languageName: node
   linkType: hard
 
@@ -1380,9 +1380,9 @@ __metadata:
   linkType: hard
 
 "lru-cache@npm:^11.0.0, lru-cache@npm:^11.5.3":
-  version: 11.5.3
-  resolution: "lru-cache@npm:11.5.3"
-  checksum: 10c0/2ad9bce6343a3544a1fd15364d8b35609aa52b2593d21fdc4877cabfe003b0f3deca4f9d6e9d13262f06e9e3d159de45c0a2f3edfc3adb46192333b5f146d8ed
+  version: 11.5.4
+  resolution: "lru-cache@npm:11.5.4"
+  checksum: 10c0/695efc15b42b4e2bf7871dc4b326bad1d85b87c05a32175ccfa2813685db417a2b65fe4677c410d0cd86954c0673cab658c0228b4509890b8157dfa2de02e95f
   languageName: node
   linkType: hard
 
@@ -1412,12 +1412,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.5":
-  version: 11.0.9
-  resolution: "minimatch@npm:11.0.9"
+  version: 11.0.10
+  resolution: "minimatch@npm:11.0.10"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/17c8b5caebaa8c1ecc1c6d58028d192f0e94ebe03976bb9f348920c107cde3185614f74543fe40dfc79ecf0bd74158b816633fc9a8f66da32c0d5327ecbb91e9
+  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
   languageName: node
   linkType: hard
 
@@ -1603,7 +1603,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-selector-parser@npm:^7.1.7, postcss-selector-parser@npm:^7.2.1":
+"postcss-selector-parser@npm:^7.2.1":
   version: 7.2.1
   resolution: "postcss-selector-parser@npm:7.2.1"
   dependencies:
@@ -1619,14 +1619,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.29, postcss@npm:^8.5.33":
-  version: 8.5.33
-  resolution: "postcss@npm:8.5.33"
+"postcss@npm:^8.5.29, postcss@npm:^8.5.34":
+  version: 8.5.34
+  resolution: "postcss@npm:8.5.34"
   dependencies:
     nanoid: "npm:^3.3.20"
     picocolors: "npm:^1.1.1"
-    source-map-js: "npm:^1.2.2"
-  checksum: 10c0/8711c5ad32a798813ae52dd51024881915ecc6171030f9cc1d3766d1969da20ade4cf71a645d7e54668cb45cb9622eac938dc1ce91fe1f9a0fa5f0bc8cbaa05a
+    source-map-js: "npm:^1.2.4"
+  checksum: 10c0/8345019777ceeda8c4a9b8c3155840b591ebb63e1b659762f9ea88f897b3d29dd1d0915fca9359704a515b6d49c3a0761ec77a13d469090979c3b405699960d0
   languageName: node
   linkType: hard
 
@@ -1695,12 +1695,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:3.10.2":
+  version: 3.10.2
+  resolution: "prettier@npm:3.10.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
+  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
   languageName: node
   linkType: hard
 
@@ -1788,9 +1788,9 @@ __metadata:
   linkType: hard
 
 "serialize-javascript@npm:^7.1.1":
-  version: 7.1.4
-  resolution: "serialize-javascript@npm:7.1.4"
-  checksum: 10c0/aece56a71a7fc54d51af3c49ef18cc8c47caa2815210709ab585c0b5e72f1e90969bd6c7947cf95e2f8e93d15595ae80ce7137800465b5fa61812693bf7e63ac
+  version: 7.1.5
+  resolution: "serialize-javascript@npm:7.1.5"
+  checksum: 10c0/04ece616266a01044a2c1c006fafa70670b2ae8c18aff73226d21fe0c56b72c259db11bce580c29acf60ebc07d823ab685e5b7f3b0845b0330c604cdf92eae1a
   languageName: node
   linkType: hard
 
@@ -1839,10 +1839,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2":
-  version: 1.2.4
-  resolution: "source-map-js@npm:1.2.4"
-  checksum: 10c0/b0fb346b142e89a19fa3299a259d8c0dc66626321634c30df260b2e8a1d4c1e219a6a28e8d10617cc54e7816d94eff5c4edd96e208172e93efc2c6fd75b111c6
+"source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.4":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
   languageName: node
   linkType: hard
 
@@ -1903,15 +1903,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint@npm:18.1.0":
-  version: 18.1.0
-  resolution: "stylelint@npm:18.1.0"
+"stylelint@npm:18.2.0":
+  version: 18.2.0
+  resolution: "stylelint@npm:18.2.0"
   dependencies:
-    "@csstools/css-calc": "npm:^3.4.3"
+    "@csstools/css-calc": "npm:^3.4.4"
     "@csstools/css-parser-algorithms": "npm:^4.0.2"
-    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.16"
+    "@csstools/css-syntax-patches-for-csstree": "npm:^1.1.17"
     "@csstools/css-tokenizer": "npm:^4.0.2"
-    "@csstools/media-query-list-parser": "npm:^5.0.2"
+    "@csstools/media-query-list-parser": "npm:^5.0.3"
     "@csstools/selector-resolve-nested": "npm:^4.0.2"
     "@csstools/selector-specificity": "npm:^6.0.1"
     colord: "npm:^2.13.0"
@@ -1920,7 +1920,7 @@ __metadata:
     ignore: "npm:^7.0.14"
     import-meta-resolve: "npm:^4.2.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.33"
+    postcss: "npm:^8.5.34"
     postcss-safe-parser: "npm:^7.1.0"
     postcss-selector-parser: "npm:^7.2.1"
     postcss-value-parser: "npm:^4.2.0"
@@ -1928,7 +1928,7 @@ __metadata:
     write-file-atomic: "npm:^8.0.0"
   bin:
     stylelint: bin/stylelint.mjs
-  checksum: 10c0/ca932128f391952131820580ec42b26c49c011cc56f6243e4447677d910bea9233225b0a48aca1fb3183684ee21d24accbaccd3405d6580b3935d9b1ae670421
+  checksum: 10c0/27bac36aeeb78a6d0e48143e8efdefd2a884e311bd1db6ca850cd5c1c2e1fa4aa13f3a52eea756d752b4e43e807496728faf721d7e400c7ff3ad5391b76d3b49
   languageName: node
   linkType: hard
 
@@ -1978,21 +1978,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tldts-core@npm:^7.6.1":
-  version: 7.6.1
-  resolution: "tldts-core@npm:7.6.1"
-  checksum: 10c0/ac4d5f30fa88b843994c36c430f58a685af1405fb040b78a4243f279345a1d2cfba07c0d41794e3170727d5f07d84fadb66c675bd8b3cdb6805b29f920b5ef5b
+"tldts-core@npm:^7.6.4":
+  version: 7.6.4
+  resolution: "tldts-core@npm:7.6.4"
+  checksum: 10c0/c27dc314dfa0d47487806a96a5f17c7e31ad35536edd45c4602d36061aae1dcc96058224e9c33d6c8241135073f41405b6a16c026f98136ec48c1bbd4a538ecf
   languageName: node
   linkType: hard
 
 "tldts@npm:^7.0.5":
-  version: 7.6.1
-  resolution: "tldts@npm:7.6.1"
+  version: 7.6.4
+  resolution: "tldts@npm:7.6.4"
   dependencies:
-    tldts-core: "npm:^7.6.1"
+    tldts-core: "npm:^7.6.4"
   bin:
     tldts: bin/cli.js
-  checksum: 10c0/137c28f0665d94fd4697a5c6388f90485261a1e0dc64a75f31c921527544677a2919ddd9410479c177157919b1fb1b952f4cba962a25c9c6700ac304ff24a5f3
+  checksum: 10c0/14739c50bd585b501e19111f00eb4988ddada41dbf764672846706ed381a834ed0d277d2ab50d18778d193c7f2f7c8076cd1d5324d8c6b6d9d52d6577685ad13
   languageName: node
   linkType: hard
 
@@ -2038,9 +2038,9 @@ __metadata:
   linkType: hard
 
 "undici@npm:^8.12.3":
-  version: 8.13.1
-  resolution: "undici@npm:8.13.1"
-  checksum: 10c0/ee202b4da4f4a663e723696c6d6f6f27f3424aaddd652ceccf1062beaddce171809445cbdbedc50dcd53f0119a1fe8ce20f7c5d320039e71915418dfc98b58a0
+  version: 8.14.1
+  resolution: "undici@npm:8.14.1"
+  checksum: 10c0/ce604ad22d8387b49a97d4e264f7ced1ec8468129baed6da7a9787ee5c90738726d6f14cfc70b983e23c4911df9c6b2f5b4a321ee85520598c0f755e01692d76
   languageName: node
   linkType: hard
 
@@ -2049,20 +2049,20 @@ __metadata:
   resolution: "untitled@workspace:."
   dependencies:
     "@eslint/js": "npm:10.0.1"
-    "@herb-tools/formatter": "npm:0.11.2"
-    "@herb-tools/linter": "npm:0.11.2"
+    "@herb-tools/formatter": "npm:0.11.3"
+    "@herb-tools/linter": "npm:0.11.3"
     "@hotwired/stimulus": "npm:3.2.2"
     "@stylistic/eslint-plugin": "npm:6.0.1"
     c8: "npm:12.0.0"
     chai: "npm:6.3.0"
-    eslint: "npm:10.15.0"
+    eslint: "npm:10.16.0"
     jsdom: "npm:31.0.1"
     mocha: "npm:12.0.3"
-    prettier: "npm:3.10.1"
+    prettier: "npm:3.10.2"
     prettier-plugin-tailwindcss: "npm:0.8.1"
     sinon: "npm:22.1.0"
     sinon-chai: "npm:4.0.1"
-    stylelint: "npm:18.1.0"
+    stylelint: "npm:18.2.0"
     stylelint-config-standard: "npm:41.1.0"
   languageName: unknown
   linkType: soft
