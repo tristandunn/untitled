@@ -11,7 +11,7 @@ gem "jbuilder",          "2.15.1"
 gem "kamal",             "2.12.0", require: false
 gem "litestream",        "0.16.1"
 gem "propshaft",         "1.3.2"
-gem "puma",              "8.1.3"
+gem "puma",              "8.1.4"
 gem "rack-timeout",      "0.7.0"
 gem "rails",             "8.1.4.1"
 gem "solid_cable",       "4.1.0"
@@ -39,7 +39,7 @@ group :development do
   gem "rubocop-performance", "1.27.0", require: false
   gem "rubocop-rails",       "2.38.0", require: false
   gem "rubocop-rake",        "0.7.1",  require: false
-  gem "rubocop-rspec",       "3.10.2", require: false
+  gem "rubocop-rspec",       "3.11.0", require: false
   gem "rubocop-rspec_rails", "2.33.0", require: false
   gem "web-console",         "4.3.0"
 end
