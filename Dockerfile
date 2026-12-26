@@ -1,5 +1,5 @@
 # Accept optional arguments.
-ARG RUBY_VERSION="4.0.10-alpine3.24"
+ARG RUBY_VERSION="4.1.0-alpine3.25"
 
 # Create a base image.
 FROM ruby:$RUBY_VERSION AS base
@@ -22,7 +22,7 @@ RUN apk -U upgrade \
 FROM base AS build
 
 # Install build dependency requirements.
-RUN apk add --no-cache build-base
+RUN apk add --no-cache build-base openssl-dev
 
 # Copy in files for Bundler.
 COPY Gemfile Gemfile.lock ./
