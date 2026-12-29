@@ -51,7 +51,6 @@ bin/terraform
 /config/terraform/*
 
 # Ignore development Rake tasks.
-lib/tasks/check.rake
 lib/tasks/css.rake
 lib/tasks/javascript.rake
 lib/tasks/ruby.rake
@@ -67,13 +66,15 @@ lib/tasks/ruby.rake
 /spec/
 /.yarn/
 .erb_lint.yml
+.herb.yml
+.prettierrc.json
 .stylelintignore
 .stylelintrc.json
 .tool-versions
 .yarnrc.yml
 Procfile.dev
 README.md
-eslint.config.cjs
+eslint.config.js
 package.json
 yarn.lock
 
