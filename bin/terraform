@@ -1,3 +1,3 @@
 #!/usr/bin/env sh
 
-terraform -chdir=config/terraform $@
+terraform -chdir=config/terraform "$@"
