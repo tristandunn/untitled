@@ -16,18 +16,20 @@ Rails.application.configure do
   # Turn on fragment caching in view templates.
   config.action_controller.perform_caching = true
 
-  # Cache digest stamped assets for far-future expiry.
-  #
-  # Short cache for others: robots.txt, sitemap.xml, 404.html, etc.
+  # Short cache for robots.txt, error pages, and other undigested files.
   config.public_file_server.headers = {
-    "cache-control" => lambda do |path, _|
-      if path.start_with?("/assets/")
-        "public, immutable, max-age=#{1.year.to_i}"
-      else
-        "public, max-age=#{1.minute.to_i}, stale-while-revalidate=#{5.minutes.to_i}"
-      end
-    end
+    "cache-control" => "public, max-age=#{1.minute.to_i}, stale-while-revalidate=#{5.minutes.to_i}"
   }
+
+  # Cache digest stamped assets for far-future expiry. Cascading passes missing
+  # assets on, so a 404 is never cached for a year.
+  config.middleware.insert_before ActionDispatch::Static, Rack::Static,
+                                  cascade:      true,
+                                  header_rules: [
+                                    [:all, { "cache-control" => "public, max-age=#{1.year.to_i}, immutable" }]
+                                  ],
+                                  root:         Rails.public_path.to_s,
+                                  urls:         ["/assets/"]
 
   # Enable serving of images, stylesheets, and JavaScripts from an asset server.
   # config.asset_host = "http://assets.example.com"
