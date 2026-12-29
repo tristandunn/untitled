@@ -15,7 +15,7 @@ describe "Homepage" do
     expect(page).to have_text(I18n.t("pages.index.description"))
   end
 
-  it "renders the the new account link", :js do
-    expect(page).to have_css("a", text: t("pages.index.new_account"))
+  it "renders the new account link", :js do
+    expect(page).to have_css("a", text: I18n.t("pages.index.new_account"))
   end
 end
