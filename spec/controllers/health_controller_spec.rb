@@ -18,7 +18,7 @@ describe HealthController, "#index" do
 
     before do
       allow(connection).to receive(:execute).with("SELECT 1").and_raise
-      allow(ActiveRecord::Base).to receive(:connection).and_return(connection)
+      allow(ActiveRecord::Base).to receive(:with_connection).and_yield(connection)
     end
 
     it { is_expected.to respond_with(503) }

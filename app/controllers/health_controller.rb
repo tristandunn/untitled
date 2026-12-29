@@ -2,7 +2,7 @@
 
 class HealthController < ActionController::Base
   CHECKS = {
-    database:   -> { ActiveRecord::Base.connection.execute("SELECT 1") },
+    database:   -> { ActiveRecord::Base.with_connection { |connection| connection.execute("SELECT 1") } },
     migrations: -> { ActiveRecord::Migration.check_all_pending! }
   }.freeze
 
