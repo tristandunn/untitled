@@ -22,7 +22,6 @@ jobs:
         env:
           COVERAGE: true
           RAILS_ENV: test
-          SE_AVOID_STATS: true
         run: bin/rails db:setup ruby:test
 
   JavaScript:

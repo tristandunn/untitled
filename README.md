@@ -5,7 +5,7 @@ A base Rails application to kickstart new projects.
 ## Features
 
 * Ruby [tests](spec/) using [RSpec](spec/spec_helper.rb) and
-  [Selenium](spec/support/capybara.rb) with
+  [Cuprite](spec/support/capybara.rb) with
   [coverage](spec/spec_helper.rb#L3-L14).
 * JavaScript [tests](spec/javascripts) using
   [Mocha](spec/javascripts/.mocharc.json) with coverage from [c8][].
@@ -52,6 +52,8 @@ Or you can run the tests with coverage and lint with a single command.
 ```
 bin/ci
 ```
+
+Note that the browser tests require Chrome or Chromium to be installed.
 
 ### Docker
 
